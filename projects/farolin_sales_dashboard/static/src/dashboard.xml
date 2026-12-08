@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="farolin_sales_dashboard.Dashboard">
+        <div class="fl-dashboard" t-att-class="{'fl-loading': state.loading}">
+            <header class="fl-header">
+                <div><span class="fl-brand">Farolin</span><span class="fl-separator">|</span><h1>Brief Sales Report</h1><p>Posted invoices less credit notes · AED</p></div>
+                <div class="fl-actions"><button class="btn btn-outline-secondary" t-on-click="clear">Clear filters</button><button class="btn btn-outline-secondary" t-on-click="switchMetric">Show <t t-esc="state.metric === 'net' ? 'quantity' : 'amount'"/></button><button class="btn btn-outline-secondary" t-on-click="load">Refresh</button></div>
+            </header>
+            <div t-if="state.error" class="alert alert-danger" role="alert"><t t-esc="state.error"/><button class="btn btn-link" t-on-click="load">Retry</button></div>
+            <t t-if="state.data">
+                <section class="fl-filters" aria-label="Report filters">
+                    <label>From<input type="date" t-model="state.from" t-on-change="load"/></label>
+                    <label>To<input type="date" t-model="state.to" t-on-change="load"/></label>
+                    <label t-foreach="filters" t-as="filter" t-key="filter[0]"><t t-esc="filter[1]"/><select t-on-change="(event) => this.filterChange(filter[0], event)"><option value="">All · select to filter</option><option t-foreach="state.data.options[filter[0]]" t-as="option" t-key="option.id" t-att-value="option.id"><t t-esc="option.label"/></option></select></label>
+                </section>
+                <div class="fl-chips"><span>Click a bar to filter the whole report. Select again to remove. Values within one filter use OR; different filters use AND.</span><button t-foreach="chips" t-as="chip" t-key="chip.key + ':' + chip.id" t-on-click="() => this.select(chip.key, chip.id)"><t t-esc="chip.dimension"/>: <t t-esc="chip.label"/> ×</button></div>
+                <section class="fl-ai-panel" aria-label="AI Analyzer">
+                    <div class="fl-ai-heading"><div><h2>AI Analyzer</h2><small>Based on the current report filters · Persian analysis</small></div><button class="btn btn-primary" t-on-click="analyze" t-att-disabled="state.loading || state.ai.busy || !!state.error || !state.data.line_count"><i class="fa fa-magic me-2"/><t t-if="state.ai.busy">Analyzing…</t><t t-else="">AI Analyzer</t></button></div>
+                    <div class="fl-actions">
+                        <button class="btn btn-outline-primary" t-on-click="analyzeWithManagementAgent"
+                                t-att-disabled="state.loading || state.ai.busy || !!state.error || !state.data.line_count">
+                            Analyze selection with Sales Management Agent
+                        </button>
+                        <button class="btn btn-outline-secondary" t-on-click="openManagementAgent"
+                                t-att-disabled="state.loading || !!state.error || !!chat.scope"
+                                t-att-aria-expanded="!!chat.scope">
+                            Open agent chat
+                        </button>
+                    </div>
+                    <p>AI Analyzer sends numeric totals, monthly trends and country/city/product-category summaries to OpenAI. Sales Management Agent also uses customer and salesperson names, same-day monthly comparisons, configured product-group targets and undelivered-order totals within your company access and current non-date filters. Internal IDs, contact details and document text are excluded. Comparison periods are shown in the answer.</p>
+                    <div t-if="state.ai.error" class="alert alert-warning" role="alert" t-esc="state.ai.error"/>
+                    <div t-if="state.ai.text" class="fl-ai-answer" dir="rtl" lang="fa" t-esc="state.ai.text"/>
+                    <small t-if="state.ai.text">تحلیل پیشنهادی هوش مصنوعی است؛ ارقام و نتیجه‌گیری‌ها را با گزارش کنترل کنید.</small>
+                    <section t-if="chat.scope" class="border-top mt-3 pt-3" aria-label="Sales Management Agent chat">
+                        <div class="fl-ai-heading">
+                            <h2>Farolin Sales Management Agent</h2>
+                            <button class="btn btn-outline-secondary" t-on-click="closeManagementChat">Close agent chat</button>
+                        </div>
+                        <p><t t-esc="chat.scope.filters.date_from"/> – <t t-esc="chat.scope.filters.date_to"/>
+                            · <t t-esc="chat.scope.labels.join(' · ') || 'All selections'"/></p>
+                        <div aria-live="polite">
+                            <div t-foreach="chat.messages" t-as="message" t-key="message_index" class="mb-2">
+                                <strong t-esc="message_index % 2 ? 'Agent' : 'You'"/>
+                                <div class="fl-ai-answer" dir="auto" t-esc="message"/>
+                            </div>
+                        </div>
+                        <div t-if="chat.error" class="alert alert-warning" role="alert" t-esc="chat.error"/>
+                        <form t-on-submit.prevent="askManagementAgent">
+                            <label class="d-block">
+                                Ask about this selection
+                                <textarea class="form-control" dir="auto" t-model="chat.question" rows="2" maxlength="2000"
+                                          t-att-disabled="chat.busy"/>
+                            </label>
+                            <small>Exact comparison questions can be answered directly by Odoo. For AI answers, questions and filtered sales summaries, customer/salesperson names, configured targets and undelivered-order totals are sent to OpenAI. Keep personal details out of questions.</small>
+                            <div class="mt-2">
+                                <button class="btn btn-primary" type="submit" t-att-disabled="chat.busy || !chat.question.trim()">
+                                    <t t-if="chat.busy">Thinking…</t><t t-else="">Send question</t>
+                                </button>
+                            </div>
+                        </form>
+                    </section>
+                </section>
+                <section class="fl-kpis"><article t-foreach="cards" t-as="card" t-key="card[0]"><span><t t-esc="card[1]"/> <small t-if="card[2]">(<t t-esc="card[2]"/>)</small></span><strong t-esc="number(state.data.totals[card[0]], card[0] === 'discount_pct' ? 1 : 0)"/></article></section>
+                <div t-if="!state.data.line_count" class="fl-empty">No posted invoice lines match these filters. Change the period or clear filters.</div>
+                <section class="fl-layout">
+                    <div class="fl-breakdowns">
+                        <article t-foreach="panels" t-as="panel" t-key="panel[0]" class="fl-panel">
+                            <h2><t t-esc="state.metric === 'net' ? 'Sale amount (AED)' : 'Quantity'"/> · <t t-esc="panel[1]"/></h2>
+                            <div class="fl-bars"><button t-foreach="rows(panel[0])" t-as="row" t-key="row.id" t-att-class="{'fl-selected': active(panel[0], row.id)}" t-att-title="row.label + ': ' + number(row[state.metric], 2)" t-on-click="() => this.select(panel[0], row.id)"><span class="fl-label" t-esc="row.label"/><span class="fl-track"><span class="fl-fill" t-att-style="barStyle(panel[0], row)"/></span><span class="fl-value" t-esc="number(row[state.metric])"/></button></div>
+                        </article>
+                    </div>
+                    <aside class="fl-trends"><article t-foreach="trends" t-as="trend" t-key="trend[0]" class="fl-panel"><h2><t t-esc="trend[1]"/> · Year &amp; month</h2><div class="fl-months"><button t-foreach="rows('month')" t-as="row" t-key="row.id" t-att-class="{'fl-selected': active('month', row.id)}" t-on-click="() => this.select('month', row.id)"><span t-esc="row.label"/><span class="fl-track"><span class="fl-fill" t-att-style="barStyle('month', row, trend[0])"/></span><strong t-esc="number(row[trend[0]], trend[0] === 'discount_pct' ? 1 : 0)"/></button></div></article></aside>
+                </section>
+                <footer class="fl-foot"><p>Source: posted customer invoice product lines; credit notes subtract amounts and quantities. AED conversion uses each invoice date. Weighted discount = discount / gross. Quantity combines each product's default unit; use a product filter for meaningful comparisons. Customer tags may overlap.</p><p><t t-esc="state.data.line_count"/> matching lines · <t t-esc="state.data.totals.credit_notes"/> credit notes · Company and record access rules apply.</p></footer>
+            </t>
+            <div t-if="state.loading" class="fl-busy" role="status">Updating report…</div>
+        </div>
+    </t>
+</templates>

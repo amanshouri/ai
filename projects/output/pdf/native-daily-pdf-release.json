@@ -1,0 +1,18 @@
+{
+  "revision": "2b7c479e573d3e0d690cf9f8c791d5ea2d869b51",
+  "module_version": "19.0.1.2.11",
+  "cron_id": 74,
+  "active": true,
+  "next_run_Tehran": "2026-12-08T18:30:00+03:30",
+  "next_run_UTC": "2026-12-08T15:00:00Z",
+  "chat_id": "-1006068261503",
+  "chat_title": "Farolin Reports (AI)",
+  "test_message_id": 8,
+  "test_state": "sent",
+  "test_format": "pdf",
+  "test_report_date": "2026-12-07",
+  "daily_run_preserved": true,
+  "tests_passed": 14,
+  "preview_pages": 3,
+  "font": "IRANSans"
+}

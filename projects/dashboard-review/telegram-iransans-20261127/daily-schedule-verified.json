@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "cron_id": 74,
+  "active": true,
+  "interval": "1 day",
+  "next_utc": "2026-11-27T15:00:00Z",
+  "next_tehran": "2026-11-27T18:30:00+03:30",
+  "failure_count": 0,
+  "module_version": "19.0.1.2.9",
+  "format": "PNG tables plus summary and AI actions",
+  "font": "IRANSans embedded",
+  "execution": "Native Odoo cron workers",
+  "codex_required": false,
+  "manual_test_does_not_block_daily": true
+}

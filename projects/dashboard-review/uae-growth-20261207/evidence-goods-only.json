@@ -1,0 +1,450 @@
+{
+  "as_of": "2026-12-07",
+  "performance_through": "2026-12-06",
+  "scope": "Main company, customer invoices posted less credit notes, AED net after discount before VAT; goods only (product.type != service); UAE-confirmed billing country only. City names merged only by case and whitespace. Mixed product quantities not summed.",
+  "periods": {
+    "Sep": {
+      "net_aed": 89335.1,
+      "customers": 42,
+      "invoices_including_credits": 103,
+      "credit_notes": 18,
+      "discount_pct": 19.44,
+      "cities_net_aed": {
+        "dubai": 29541.81,
+        "sharjah": 20940.35,
+        "unspecified": 17306.13,
+        "ajman": 16724.49,
+        "ras al khaimah": 4822.32
+      },
+      "categories_net_aed": {
+        "Saleable Products (Farolin) / Biscuit / Farkhondeh": 66555.23,
+        "Saleable Products (Farolin) / Biscuit / Bika": 9047.15,
+        "Saleable Products (Farolin) / Tart / Royal Joy": 6578.34,
+        "Saleable Products (Farolin) / Biscuit / Meet Joy": 2498.59,
+        "Saleable Products (Farolin) / Sandwich Biscuit / Alvita": 2010.0,
+        "Saleable Products (Farolin) / Biscuit / Book": 1400.0,
+        "Saleable Products (Farolin) / Mini Cracker / Fun Of Day": 1164.79,
+        "Saleable Products (Farolin) / Cracker / Alvita": 81.0
+      },
+      "teams_net_aed": {
+        "Farolin Local Sales Team": 89335.1
+      }
+    },
+    "Oct": {
+      "net_aed": 103503.35,
+      "customers": 51,
+      "invoices_including_credits": 122,
+      "credit_notes": 29,
+      "discount_pct": 22.67,
+      "cities_net_aed": {
+        "dubai": 35477.06,
+        "sharjah": 20934.75,
+        "unspecified": 17430.8,
+        "ajman": 13924.15,
+        "ras al khaimah": 8933.79,
+        "fujairah": 4089.2,
+        "umm al quwain": 2713.6
+      },
+      "categories_net_aed": {
+        "Saleable Products (Farolin) / Biscuit / Farkhondeh": 87989.56,
+        "Saleable Products (Farolin) / Tart / Royal Joy": 6380.06,
+        "Saleable Products (Farolin) / Biscuit / Meet Joy": 5741.2,
+        "Saleable Products (Farolin) / Biscuit / Bika": 3906.76,
+        "Saleable Products (Farolin) / ShortBread / Queen Joy": -98.4,
+        "Saleable Products (Farolin) / Mini Cracker / Fun Of Day": -415.83
+      },
+      "teams_net_aed": {
+        "Farolin Local Sales Team": 103503.35
+      }
+    },
+    "Nov": {
+      "net_aed": 149812.25,
+      "customers": 59,
+      "invoices_including_credits": 130,
+      "credit_notes": 16,
+      "discount_pct": 21.02,
+      "cities_net_aed": {
+        "dubai": 52568.64,
+        "abu dhabi": 28677.42,
+        "sharjah": 28316.34,
+        "unspecified": 18576.78,
+        "ajman": 13230.38,
+        "ras al khaimah": 8442.69
+      },
+      "categories_net_aed": {
+        "Saleable Products (Farolin) / Biscuit / Farkhondeh": 130122.72,
+        "Saleable Products (Farolin) / Tart / Royal Joy": 12846.36,
+        "Saleable Products (Farolin) / Biscuit / Meet Joy": 5280.03,
+        "Saleable Products (Farolin) / Biscuit / Bika": 1014.45,
+        "Saleable Products (Farolin) / Biscuit / Quiche Bread / Royal Joy": 432.0,
+        "Saleable Products (Farolin) / Mini Cracker / Fun Of Day": 63.61,
+        "Saleable Products (Farolin) / Croissant / Ben": 53.08
+      },
+      "teams_net_aed": {
+        "Farolin Local Sales Team": 149812.25
+      },
+      "products": [
+        {
+          "name": "[999911] Farkhondeh Biscuit PZ (Barley Topped  Sesame, 700g)",
+          "net_aed": 22199.04,
+          "customers": 52,
+          "discount_pct": 15.18
+        },
+        {
+          "name": "[999909] Farkhondeh Biscuit PZ (Cardamom Topped  Sesame, 700g)",
+          "net_aed": 21156.79,
+          "customers": 51,
+          "discount_pct": 14.77
+        },
+        {
+          "name": "[999906] Farkhondeh Biscuit PZ (Saffron, 750g)",
+          "net_aed": 17712.41,
+          "customers": 50,
+          "discount_pct": 18.97
+        },
+        {
+          "name": "[999914] Farkhondeh Biscuit PZ (Coconut, 750g)",
+          "net_aed": 13931.28,
+          "customers": 49,
+          "discount_pct": 19.21
+        },
+        {
+          "name": "[999912] Farkhondeh Biscuit PZ (Orange, 750g)",
+          "net_aed": 13488.38,
+          "customers": 47,
+          "discount_pct": 19.54
+        },
+        {
+          "name": "[999920] Farkhondeh Biscuit PZ (Hazelnut, 750g)",
+          "net_aed": 12680.0,
+          "customers": 48,
+          "discount_pct": 19.1
+        },
+        {
+          "name": "[999916] Farkhondeh Biscuit PZ (Banana, 750g)",
+          "net_aed": 12351.63,
+          "customers": 46,
+          "discount_pct": 19.52
+        },
+        {
+          "name": "[999991] Farkhondeh Biscuit KH (Sugar Free, 195g, IF)",
+          "net_aed": 5603.83,
+          "customers": 33,
+          "discount_pct": 21.71
+        },
+        {
+          "name": "[9999129] Royal Joy Tart Kunafa Pistachio (Box, 6 pcs)",
+          "net_aed": 5049.26,
+          "customers": 7,
+          "discount_pct": 27.28
+        },
+        {
+          "name": "[999992] Farkhondeh Biscuit KH (Dark Chocolate Sugar Free, 195g, IF)",
+          "net_aed": 4146.39,
+          "customers": 33,
+          "discount_pct": 27.48
+        },
+        {
+          "name": "[999993] Farkhondeh Biscuit KH (Saffron Sugar Free, 195g, IF)",
+          "net_aed": 3925.93,
+          "customers": 33,
+          "discount_pct": 27.24
+        },
+        {
+          "name": "[999938] Royal JOY Tart Chocolate (Box, 6 pcs)",
+          "net_aed": 3404.58,
+          "customers": 4,
+          "discount_pct": 9.34
+        }
+      ]
+    },
+    "Dec1_6": {
+      "net_aed": 19370.79,
+      "customers": 11,
+      "invoices_including_credits": 15,
+      "credit_notes": 2,
+      "discount_pct": 21.88,
+      "cities_net_aed": {
+        "dubai": 9102.54,
+        "abu dhabi": 6431.4,
+        "ras al khaimah": 3216.85,
+        "unspecified": 628.0,
+        "sharjah": -8.0
+      },
+      "categories_net_aed": {
+        "Saleable Products (Farolin) / Biscuit / Farkhondeh": 14426.86,
+        "Saleable Products (Farolin) / Tart / Royal Joy": 2621.13,
+        "Saleable Products (Farolin) / Biscuit / Meet Joy": 2107.2,
+        "Saleable Products (Farolin) / Biscuit / Bika": 153.0,
+        "Saleable Products (Farolin) / Mini Cracker / Fun Of Day": 62.6
+      },
+      "teams_net_aed": {
+        "Farolin Local Sales Team": 19370.79
+      },
+      "products": [
+        {
+          "name": "[999911] Farkhondeh Biscuit PZ (Barley Topped  Sesame, 700g)",
+          "net_aed": 3260.64,
+          "customers": 6,
+          "discount_pct": 18.21
+        },
+        {
+          "name": "[999909] Farkhondeh Biscuit PZ (Cardamom Topped  Sesame, 700g)",
+          "net_aed": 2255.04,
+          "customers": 6,
+          "discount_pct": 17.29
+        },
+        {
+          "name": "[999906] Farkhondeh Biscuit PZ (Saffron, 750g)",
+          "net_aed": 1935.04,
+          "customers": 5,
+          "discount_pct": 19.59
+        },
+        {
+          "name": "[999912] Farkhondeh Biscuit PZ (Orange, 750g)",
+          "net_aed": 1935.04,
+          "customers": 5,
+          "discount_pct": 19.59
+        },
+        {
+          "name": "[999914] Farkhondeh Biscuit PZ (Coconut, 750g)",
+          "net_aed": 1903.04,
+          "customers": 5,
+          "discount_pct": 19.5
+        },
+        {
+          "name": "[999920] Farkhondeh Biscuit PZ (Hazelnut, 750g)",
+          "net_aed": 1224.64,
+          "customers": 4,
+          "discount_pct": 19.22
+        },
+        {
+          "name": "[999916] Farkhondeh Biscuit PZ (Banana, 750g)",
+          "net_aed": 1216.64,
+          "customers": 5,
+          "discount_pct": 19.32
+        },
+        {
+          "name": "[9999163] Meet Joy Dessert Cake Choco Velvet",
+          "net_aed": 1053.6,
+          "customers": 4,
+          "discount_pct": 31.41
+        },
+        {
+          "name": "[9999164] Meet Joy Dessert Cake Chocolate",
+          "net_aed": 1053.6,
+          "customers": 4,
+          "discount_pct": 31.41
+        },
+        {
+          "name": "[9999129] Royal Joy Tart Kunafa Pistachio (Box, 6 pcs)",
+          "net_aed": 973.93,
+          "customers": 2,
+          "discount_pct": 20.9
+        },
+        {
+          "name": "[999938] Royal JOY Tart Chocolate (Box, 6 pcs)",
+          "net_aed": 868.65,
+          "customers": 2,
+          "discount_pct": 3.88
+        },
+        {
+          "name": "[9999118] Royal Joy Tart Coco Chocolate (Box, 6 pcs)",
+          "net_aed": 350.7,
+          "customers": 1,
+          "discount_pct": 50.0
+        }
+      ]
+    },
+    "Nov1_6": {
+      "net_aed": 14586.44,
+      "customers": 9,
+      "invoices_including_credits": 14,
+      "credit_notes": 2,
+      "discount_pct": 19.48,
+      "cities_net_aed": {
+        "ajman": 4511.3,
+        "ras al khaimah": 4104.32,
+        "sharjah": 2786.32,
+        "unspecified": 1696.0,
+        "dubai": 1488.5
+      },
+      "categories_net_aed": {
+        "Saleable Products (Farolin) / Biscuit / Farkhondeh": 14191.94,
+        "Saleable Products (Farolin) / Biscuit / Meet Joy": 318.0,
+        "Saleable Products (Farolin) / Biscuit / Bika": 76.5
+      },
+      "teams_net_aed": {
+        "Farolin Local Sales Team": 14586.44
+      }
+    }
+  },
+  "all_countries_net_aed": {
+    "United Arab Emirates": 387036.65,
+    "Unspecified": 28551.84,
+    "Oman": 18104.8
+  },
+  "reactivation_candidate_definition": "Net-positive customers Sep1-Nov6 without net-positive sales Nov7-Dec6; candidates require checking actual last order, receivables and availability before outreach.",
+  "reactivation_candidates": 30,
+  "candidate_prior_net_aed": 55195.6,
+  "nov_net_positive_customers": 58,
+  "nov_cracker_net_positive_customers": 1,
+  "nov_customers_without_positive_cracker_sales": 57,
+  "cracker_nov": {
+    "net_aed": 63.61,
+    "customers": 2,
+    "invoices_including_credits": 2,
+    "credit_notes": 1,
+    "discount_pct": 0.0,
+    "cities_net_aed": {
+      "abu dhabi": 70.56,
+      "ras al khaimah": -6.95
+    },
+    "categories_net_aed": {
+      "Saleable Products (Farolin) / Mini Cracker / Fun Of Day": 63.61
+    },
+    "teams_net_aed": {
+      "Farolin Local Sales Team": 63.61
+    }
+  },
+  "cracker_sept_to_dec6": {
+    "net_aed": 875.17,
+    "customers": 11,
+    "invoices_including_credits": 21,
+    "credit_notes": 12,
+    "discount_pct": 60.21,
+    "cities_net_aed": {
+      "unspecified": 1751.87,
+      "abu dhabi": 133.16,
+      "dubai": -13.9,
+      "ras al khaimah": -97.89,
+      "ajman": -898.07
+    },
+    "categories_net_aed": {
+      "Saleable Products (Farolin) / Mini Cracker / Fun Of Day": 875.17
+    },
+    "teams_net_aed": {
+      "Farolin Local Sales Team": 875.17
+    }
+  },
+  "stock_note": "Available=on hand minus reserved in internal locations excluding names containing scrap; expiry and commercial suitability not verified.",
+  "live_available_stock": [
+    {
+      "name": "[9999129] Royal Joy Tart Kunafa Pistachio (Box, 6 pcs)",
+      "unit": "Units",
+      "available": 377.0
+    },
+    {
+      "name": "[999938] Royal JOY Tart Chocolate (Box, 6 pcs)",
+      "unit": "Box",
+      "available": 757.0
+    },
+    {
+      "name": "[9999118] Royal Joy Tart Coco Chocolate (Box, 6 pcs)",
+      "unit": "Units",
+      "available": 41.0
+    },
+    {
+      "name": "[9999107] Royal JOY Tart Chocolate MW Kit Kat (6 pcs)",
+      "unit": "Box",
+      "available": 0
+    },
+    {
+      "name": "[9999112] Royal Joy Tart Choco Velvet (Box, 6 pcs)",
+      "unit": "Units",
+      "available": 369.0
+    },
+    {
+      "name": "[999936] Royal JOY Tart Cherry (Box, 6 pcs)",
+      "unit": "Box",
+      "available": 178.0
+    },
+    {
+      "name": "[9999124] Royal Joy Tart Choco Vanilla (Box, 6 pcs)",
+      "unit": "Units",
+      "available": 140.0
+    },
+    {
+      "name": "[999980] Fun Of Day Mini Cracker 15 (BBQ, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 0
+    },
+    {
+      "name": "[999984] Fun Of Day Mini Cracker 15 (Cheese, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 0
+    },
+    {
+      "name": "[999983] Fun Of Day Mini Cracker 15 (Cheese, 12 x 6 Pcs)",
+      "unit": "Units",
+      "available": 24174.0
+    },
+    {
+      "name": "[999979] Fun Of Day Mini Cracker 15 (BBQ, 12 x 6 Pcs)",
+      "unit": "Units",
+      "available": 42504.0
+    },
+    {
+      "name": "[999940] Royal JOY Tart Red Velvet (Box, 6 pcs)",
+      "unit": "Box",
+      "available": 148.0
+    },
+    {
+      "name": "[9999165] Ben Croissant (Cocoa Cream)",
+      "unit": "Units",
+      "available": 2808.0
+    },
+    {
+      "name": "[999978] Fun Of Day Mini Cracker 20 (Garlic & Pepper, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 168.0
+    },
+    {
+      "name": "[999985] Fun Of Day Mini Cracker 15 (Garlic & Pepper, 12 x 6 Pcs)",
+      "unit": "Units",
+      "available": 0
+    },
+    {
+      "name": "[999982] Fun Of Day Mini Cracker 15 (Sour cream & Onion, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 0
+    },
+    {
+      "name": "[999934] Royal JOY Tart Caramel (Box, 6 pcs)",
+      "unit": "Box",
+      "available": 73.0
+    },
+    {
+      "name": "[999986] Fun Of Day Mini Cracker 15 (Garlic & Pepper, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": -132.0
+    },
+    {
+      "name": "[999974] Fun Of Day Mini Cracker 20 (Cheese, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 256.0
+    },
+    {
+      "name": "[999981] Fun Of Day Mini Cracker 15 (Sour cream & Onion, 12 x 6 Pcs)",
+      "unit": "Units",
+      "available": 534.0
+    },
+    {
+      "name": "[999972] Fun Of Day Mini Cracker 20 (Sour cream & Onion, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 172.0
+    },
+    {
+      "name": "[999976] Fun Of Day Mini Cracker 20 (BBQ, 6 x 12 Pcs)",
+      "unit": "Units",
+      "available": 184.0
+    }
+  ],
+  "undelivered_orders": {
+    "status": "available",
+    "net_aed": 21443.899999999998,
+    "orders": 38,
+    "lines": 104,
+    "basis": "Current remaining physical quantity of confirmed orders, after discount before tax; AED at order date; includes partially delivered orders; services/downpayments excluded. Dashboard date range is not a historical backlog cutoff."
+  }
+}

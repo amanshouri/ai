@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_farolin_target_read,Farolin target read,model_farolin_sales_monthly_target,account.group_account_invoice,1,0,0,0
+access_farolin_target_admin,Farolin target administration,model_farolin_sales_monthly_target,base.group_system,1,1,1,1
+access_farolin_carton_read,Farolin carton read,model_farolin_sales_carton_mapping,account.group_account_invoice,1,0,0,0
+access_farolin_carton_admin,Farolin carton administration,model_farolin_sales_carton_mapping,base.group_system,1,1,1,1

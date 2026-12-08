@@ -1,0 +1,20 @@
+Kardex Odoo.sh test3 release — 2026-11-01
+Repository: adminfarolin/odoo19, branch test3 only.
+Final commit: 304e68f11d14d49b984e65ceb2602e01438e7781
+Odoo.sh build: Test Success.
+Test instance: https://farolin-odoo19-test3-40987291.dev.odoo.com
+Report: /odoo/action-1452; Inventory > Reporting > Kardex Report.
+Installed via Apps > Activate. Upgraded after fixing empty/all-record filter requirements.
+10 local regression tests passed; all four workbook templates assert English static text and LTR.
+Live quantity/value report: product 999931, 2026-10-01 through 2026-11-01.
+Company quantity: opening 368, incoming 15, closing 383.
+Company move values (AED): opening 175.89, closing 183.06.
+Warehouse quantity: opening 131; four outgoing movements 45+60+15+11; closing 0.
+Value export correctly rejected warehouse-specific scope.
+Aggregated all-product workbook: 653 data rows, 19 columns; unfiltered scope works.
+Category mixed-unit selections correctly rejected (Construction materials and hardware, Meet Joy).
+Category generation smoke test: category ID 1, one zero-balance row. A nonzero category valuation reconciliation was not performed.
+After English deployment: actual quantity, value, aggregate and category files downloaded and reopened.
+English titles/headers verified. No Persian static text in sampled header cells. LTR verified.
+Original names from records (products/categories/accounts/partners) may contain Persian and are preserved.
+No production branch merge, production configuration update, or stock data edits performed.

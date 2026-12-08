@@ -1,0 +1,18 @@
+Product Expiry Management production release - 2026-10-31
+Manual backup ready: 2026-10-31 05:34:32 UTC / 09:04:32 Asia/Tehran.
+Database: farolin-odoo19-erp-28643205.
+Backup comment: Before Product Expiry release - 2026-10-31.
+Pre-release revision: 21885ae8406c466f70977eaab61d82a40c0f73f3.
+PR: https://github.com/adminfarolin/odoo19/pull/5
+User explicitly authorized erp release on 2026-10-31.
+Pending prompt save/reload test completed successfully on test3; original expiry prompt restored after temporary validation text.
+Merged revision: 046d7689947f2771ef9af928d9f02bbb768fd6aa.
+ERP build available (Test Warning); report and assets load successfully.
+Production default on 2026-10-31: 906 grouped inventory rows, 426 products.
+Buckets: expired recent 30, expired old 131, medium 14, long 69, urgent 4, unknown 658.
+Urgent filter returns 4 products / 4 rows.
+Production real AI response succeeded on urgent filter (4 rows / 102 Box in scrap-labelled locations); scope disclaimer present and no direct sale recommendation for scrap stock.
+Dedicated expiry settings load at /odoo/action-1451 with independent Persian prompt.
+Report at /odoo/action-1450 left open with urgent filter for review.
+Evidence: expiry-erp-live-2026-10-31.png, expiry-erp-ai-2026-10-31.png, expiry-erp-settings-2026-10-31.png.
+No inventory, lot, product, sales or payment record was modified.

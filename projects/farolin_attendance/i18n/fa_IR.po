@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Language: fa_IR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: farolin_attendance
+msgid "Employee Attendance"
+msgstr "حضور و غیاب کارکنان"
+
+#. module: farolin_attendance
+msgid "My Attendance"
+msgstr "سوابق حضور من"
+
+#. module: farolin_attendance
+msgid "Attendance Records"
+msgstr "سوابق حضور و غیاب"
+
+#. module: farolin_attendance
+msgid "Present Employees"
+msgstr "کارکنان حاضر"
+
+#. module: farolin_attendance
+msgid "Attendance Hours"
+msgstr "ساعات حضور"
+
+#. module: farolin_attendance
+msgid "Attendance Details"
+msgstr "جزئیات حضور"
+
+#. module: farolin_attendance
+msgid "Attendance Note"
+msgstr "یادداشت حضور"
+
+#. module: farolin_attendance
+msgid "Attendance Status"
+msgstr "وضعیت حضور"
+
+#. module: farolin_attendance
+msgid "Present"
+msgstr "حاضر"
+
+#. module: farolin_attendance
+msgid "Checked Out"
+msgstr "خروج ثبت شده"
+
+#. module: farolin_attendance
+msgid "Total Hours"
+msgstr "مجموع ساعات"
+
+#. module: farolin_attendance
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: farolin_attendance
+msgid "Day"
+msgstr "روز"
+
+#. module: farolin_attendance
+msgid "Month"
+msgstr "ماه"
+
+#. module: farolin_attendance
+msgid "Date"
+msgstr "تاریخ"
+

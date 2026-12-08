@@ -1,0 +1,307 @@
+{
+  "as_of": "2026-12-07",
+  "count": 30,
+  "prior_net_total": 55195.6,
+  "rows": [
+    {
+      "name": "Grand City Star General Trading LLC",
+      "city": "Dubai",
+      "last_invoice_date": "2026-09-25",
+      "last_goods_invoice_net_aed": 416.5,
+      "prior_net_aed": 416.5,
+      "recent_net_aed": 0,
+      "overdue_aed": 437.33,
+      "active": true
+    },
+    {
+      "name": "ROYA ABRAR MINI MART L.L.C-DXB",
+      "city": "Dubai",
+      "last_invoice_date": "2026-09-25",
+      "last_goods_invoice_net_aed": 362.4,
+      "prior_net_aed": 292.9,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "EMIRATES GALLERY DISCOUNT LLC",
+      "city": "FUJAIRAH",
+      "last_invoice_date": "2026-10-12",
+      "last_goods_invoice_net_aed": 1859.2,
+      "prior_net_aed": 1709.2,
+      "recent_net_aed": 0,
+      "overdue_aed": 1952.16,
+      "active": true
+    },
+    {
+      "name": "TOP 10 LLC-FUJAIRAH",
+      "city": "FUJAIRAH",
+      "last_invoice_date": "2026-10-09",
+      "last_goods_invoice_net_aed": 367.2,
+      "prior_net_aed": 367.2,
+      "recent_net_aed": 0,
+      "overdue_aed": 385.56,
+      "active": true
+    },
+    {
+      "name": "20PLAZA LLC-FUJAIRAH",
+      "city": "FUJAIRAH",
+      "last_invoice_date": "2026-10-09",
+      "last_goods_invoice_net_aed": 1359.6,
+      "prior_net_aed": 1015.6,
+      "recent_net_aed": 0,
+      "overdue_aed": 1427.58,
+      "active": true
+    },
+    {
+      "name": "AL ITMENAN Foodstuff TR LLC",
+      "city": "SHARJAH",
+      "last_invoice_date": "2026-10-14",
+      "last_goods_invoice_net_aed": 1658.0,
+      "prior_net_aed": 1658.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "NEW DAY CENTER TR.L.L.C.SP-SHARJAH",
+      "city": "SHARJAH",
+      "last_invoice_date": "2026-10-06",
+      "last_goods_invoice_net_aed": 1676.9,
+      "prior_net_aed": 3689.67,
+      "recent_net_aed": 0,
+      "overdue_aed": 1760.75,
+      "active": true
+    },
+    {
+      "name": "United Discount Center LLC",
+      "city": "Ajman",
+      "last_invoice_date": "2026-09-19",
+      "last_goods_invoice_net_aed": 761.0,
+      "prior_net_aed": 761.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "MS MAX DISCOUNT CENTER (S.P.S - L.L.C)-AJMAN",
+      "city": "AJMAN",
+      "last_invoice_date": "2026-11-03",
+      "last_goods_invoice_net_aed": 1729.9,
+      "prior_net_aed": 1729.9,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "High Five Foodstuff Trading LLC",
+      "city": "Dubai",
+      "last_invoice_date": "2026-10-23",
+      "last_goods_invoice_net_aed": 7680.0,
+      "prior_net_aed": 7680.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 8064.0,
+      "active": true
+    },
+    {
+      "name": "BEST GIFTS CENTER",
+      "city": "SHARJAH",
+      "last_invoice_date": "2026-09-24",
+      "last_goods_invoice_net_aed": 1187.2,
+      "prior_net_aed": 619.2,
+      "recent_net_aed": 0,
+      "overdue_aed": 1246.56,
+      "active": true
+    },
+    {
+      "name": "TRAFFIC GENERAL TRADING-Satwa",
+      "city": "Dubai",
+      "last_invoice_date": "2026-10-24",
+      "last_goods_invoice_net_aed": 712.32,
+      "prior_net_aed": 623.92,
+      "recent_net_aed": 0,
+      "overdue_aed": 747.95,
+      "active": true
+    },
+    {
+      "name": "AL KABAYEL OASIS TRADING (L.L.C)",
+      "city": "Dubai",
+      "last_invoice_date": "2026-09-15",
+      "last_goods_invoice_net_aed": 2146.29,
+      "prior_net_aed": 2146.29,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "DELTA TRADING CENTER L.L.C (Branch 01) - Sheikh Ammar Street Near Court Jurf2 Ajman",
+      "city": "Dubai",
+      "last_invoice_date": "2026-10-29",
+      "last_goods_invoice_net_aed": 459.52,
+      "prior_net_aed": 1344.64,
+      "recent_net_aed": 0,
+      "overdue_aed": 482.49,
+      "active": true
+    },
+    {
+      "name": "CITY NAS CENTER (S.P.S - L.L.C)",
+      "city": "Ajman",
+      "last_invoice_date": "2026-10-13",
+      "last_goods_invoice_net_aed": 1307.64,
+      "prior_net_aed": 1307.64,
+      "recent_net_aed": 0,
+      "overdue_aed": 1373.05,
+      "active": true
+    },
+    {
+      "name": "Ali Baba Discount Market Branch-1",
+      "city": "Fujairah",
+      "last_invoice_date": "2026-10-09",
+      "last_goods_invoice_net_aed": 1159.2,
+      "prior_net_aed": 1159.2,
+      "recent_net_aed": 0,
+      "overdue_aed": 1217.16,
+      "active": true
+    },
+    {
+      "name": "EMIRATES DISCOUNT CENTER-HATTA",
+      "city": "Dubai",
+      "last_invoice_date": "2026-09-23",
+      "last_goods_invoice_net_aed": 296.8,
+      "prior_net_aed": 296.8,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "GIFT MART GENERAL TRADING L.L.C - AJMAN YASMEEN",
+      "city": "AJMAN",
+      "last_invoice_date": "2026-09-12",
+      "last_goods_invoice_net_aed": 162.0,
+      "prior_net_aed": 162.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "CITY MARKET-UAQ",
+      "city": "Umm al Quwain",
+      "last_invoice_date": "2026-10-05",
+      "last_goods_invoice_net_aed": 2713.6,
+      "prior_net_aed": 2713.6,
+      "recent_net_aed": 0,
+      "overdue_aed": 5342.4,
+      "active": true
+    },
+    {
+      "name": "DAY TO DAY INTERNATIONAL HYPERMARKET LLC- (Sole Proprietorship) SHJ-BR - SHJ.BR1",
+      "city": "SHARJAH",
+      "last_invoice_date": "2026-10-27",
+      "last_goods_invoice_net_aed": 674.8,
+      "prior_net_aed": 674.8,
+      "recent_net_aed": 0,
+      "overdue_aed": 708.54,
+      "active": true
+    },
+    {
+      "name": "SAVING HOME GENERAL TRADING LLC AJMAN",
+      "city": "AJMAN",
+      "last_invoice_date": "2026-10-27",
+      "last_goods_invoice_net_aed": 339.2,
+      "prior_net_aed": 286.51,
+      "recent_net_aed": 0,
+      "overdue_aed": 665.91,
+      "active": true
+    },
+    {
+      "name": "MARJAN GALLERY TRADING CO LLC-RAK BRANCH",
+      "city": "RAS AL KHAIMAH",
+      "last_invoice_date": "2026-11-06",
+      "last_goods_invoice_net_aed": 712.32,
+      "prior_net_aed": 1899.52,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "CITY MAX GENERAL TRADING ( S.P.S-L.L.C)",
+      "city": "Ajman",
+      "last_invoice_date": "2026-09-24",
+      "last_goods_invoice_net_aed": 1120.0,
+      "prior_net_aed": 6464.54,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": false
+    },
+    {
+      "name": "EMARATS MARKETS LLC",
+      "city": "AJMAN",
+      "last_invoice_date": "2026-09-24",
+      "last_goods_invoice_net_aed": 540.0,
+      "prior_net_aed": 870.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 0,
+      "active": true
+    },
+    {
+      "name": "MOTHAMAN FOODSTUFF TRADING L.L.C",
+      "city": "Ajman",
+      "last_invoice_date": "2026-11-05",
+      "last_goods_invoice_net_aed": 2781.4,
+      "prior_net_aed": 2781.4,
+      "recent_net_aed": 0,
+      "overdue_aed": 2757.47,
+      "active": true
+    },
+    {
+      "name": "M.City Mart General Trading LLC",
+      "city": "Ajman",
+      "last_invoice_date": "2026-10-19",
+      "last_goods_invoice_net_aed": 1092.0,
+      "prior_net_aed": 1092.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 1146.6,
+      "active": true
+    },
+    {
+      "name": "GIFT GALLERY GENERAL TRADING L.L.C",
+      "city": "Ajman",
+      "last_invoice_date": "2026-10-31",
+      "last_goods_invoice_net_aed": 5766.4,
+      "prior_net_aed": 10252.8,
+      "recent_net_aed": 0,
+      "overdue_aed": 7734.72,
+      "active": true
+    },
+    {
+      "name": "LULU HYPERMARKET LLC",
+      "city": "Unspecified",
+      "last_invoice_date": "2026-10-16",
+      "last_goods_invoice_net_aed": 381.72,
+      "prior_net_aed": 540.77,
+      "recent_net_aed": 0,
+      "overdue_aed": 2070.81,
+      "active": true
+    },
+    {
+      "name": "GIFT DAY GENERAL TRADING (S.P.S - L.L.C)",
+      "city": "AJMAN",
+      "last_invoice_date": "2026-09-17",
+      "last_goods_invoice_net_aed": 216.0,
+      "prior_net_aed": 216.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 226.8,
+      "active": true
+    },
+    {
+      "name": "AL JAZEERA DISCOUNTS MARKETS LLC",
+      "city": "RAS AL KHAIMAH",
+      "last_invoice_date": "2026-09-01",
+      "last_goods_invoice_net_aed": 424.0,
+      "prior_net_aed": 424.0,
+      "recent_net_aed": 0,
+      "overdue_aed": 445.2,
+      "active": true
+    }
+  ]
+}

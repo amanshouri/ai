@@ -1,0 +1,80 @@
+{
+  "months": [
+    "2026-11-01",
+    "2026-12-01",
+    "2027-01-01",
+    "2027-02-01"
+  ],
+  "source_sha256": "33b4535f0cc2e01feba7989a1ff6018c3b2604221c5730a980eab5a26cdbb871",
+  "groups": [
+    {
+      "name": "Farkhondeh PZ",
+      "cartons": 2400,
+      "codes": [
+        "999906",
+        "999909",
+        "999911",
+        "999912",
+        "999914",
+        "999916",
+        "999920"
+      ],
+      "source": "Sheet1!B3:C9"
+    },
+    {
+      "name": "Farkhondeh and Bika KH",
+      "cartons": 300,
+      "codes": [
+        "999988",
+        "999987",
+        "999989",
+        "999990",
+        "999991",
+        "999992",
+        "999993"
+      ],
+      "source": "Sheet1!B10:C16"
+    },
+    {
+      "name": "Royal JOY Tart",
+      "cartons": 100,
+      "codes": [
+        "999936",
+        "999940",
+        "999938",
+        "999934",
+        "9999112",
+        "9999118",
+        "9999124"
+      ],
+      "source": "Sheet1!B17:C23"
+    },
+    {
+      "name": "Meet Joy Dessert Cake",
+      "cartons": 450,
+      "codes": [
+        "9999162",
+        "9999163",
+        "9999164"
+      ],
+      "source": "Sheet1!B24:C26"
+    },
+    {
+      "name": "Fun Of Day Mini Cracker",
+      "cartons": 500,
+      "codes": [
+        "999983",
+        "999979"
+      ],
+      "source": "Sheet1!B27:C28"
+    },
+    {
+      "name": "Ben Croissant",
+      "cartons": 500,
+      "codes": [
+        "9999165"
+      ],
+      "source": "Sheet1!B29:C29"
+    }
+  ]
+}

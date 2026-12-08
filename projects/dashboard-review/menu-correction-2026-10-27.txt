@@ -1,0 +1,9 @@
+Menu correction deployed on 2026-10-27.
+PR: https://github.com/adminfarolin/odoo19/pull/2 (merged)
+ERP commit: 121426f2394b872dfdbe826a32f61e0845f399bc
+Addon version: 19.0.1.0.1; application=False.
+Parent XML ID verified from actual production menu metadata: spreadsheet_dashboard.spreadsheet_dashboard_menu_root.
+Verified on test3 and erp: no separate Farolin home app; report opens through Dashboards > Farolin Sales > Brief Sales Report; financial KPIs unchanged.
+On narrow screens use the hamburger menu within Dashboards to find Farolin Sales.
+Latest stage metadata build: Success. Production upgrade: Warning; inspected warnings refer to existing Artarad models, selection overrides, deprecated Domain APIs, tracking parameter, readonly metadata and existing calendar constraint; no new Farolin runtime error observed.
+Earlier manual ERP backup remains available under the previously documented retention.

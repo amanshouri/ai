@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="rule_monthly_target_company" model="ir.rule">
+        <field name="name">Sales targets: current companies</field>
+        <field name="model_id" ref="model_farolin_sales_monthly_target"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_carton_mapping_company" model="ir.rule">
+        <field name="name">Carton units: current companies</field>
+        <field name="model_id" ref="model_farolin_sales_carton_mapping"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="view_monthly_target_list" model="ir.ui.view">
+        <field name="name">farolin.sales.monthly.target.list</field>
+        <field name="model">farolin.sales.monthly.target</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="month"/>
+                <field name="name"/>
+                <field name="scope"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="amount_defined"/>
+                <field name="amount_aed" invisible="not amount_defined"/>
+                <field name="cartons"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_monthly_target_form" model="ir.ui.view">
+        <field name="name">farolin.sales.monthly.target.form</field>
+        <field name="model">farolin.sales.monthly.target</field>
+        <field name="arch" type="xml">
+            <form string="Monthly Product Group Target"><sheet>
+                <div class="alert alert-info">Select the first day of the month. A target covers either a category and all descendants, or the combined selected products. Overlapping targets are not allowed. Leave AED Target Defined unchecked when no monetary target was supplied. Carton conversion requires an explicit product carton unit.</div>
+                <group>
+                    <field name="company_id" groups="base.group_multi_company"/>
+                    <field name="month"/>
+                    <field name="scope"/>
+                    <field name="group_name" invisible="scope != 'products'" required="scope == 'products'"/>
+                    <field name="category_id" invisible="scope != 'category'" required="scope == 'category'"/>
+                    <field name="product_ids" widget="many2many_tags" invisible="scope != 'products'" required="scope == 'products'"/>
+                    <field name="currency_id" invisible="True"/>
+                    <field name="amount_defined"/>
+                    <field name="amount_aed" invisible="not amount_defined"/>
+                    <field name="cartons"/>
+                    <field name="source_reference" readonly="True"/>
+                </group>
+            </sheet></form>
+        </field>
+    </record>
+    <record id="view_carton_mapping_list" model="ir.ui.view">
+        <field name="name">farolin.sales.carton.mapping.list</field>
+        <field name="model">farolin.sales.carton.mapping</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="product_id"/>
+                <field name="uom_id"/>
+            </list>
+        </field>
+    </record>
+    <record id="action_monthly_targets" model="ir.actions.act_window">
+        <field name="name">Monthly Product Group Targets</field>
+        <field name="res_model">farolin.sales.monthly.target</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="action_carton_units" model="ir.actions.act_window">
+        <field name="name">Product Carton Units</field>
+        <field name="res_model">farolin.sales.carton.mapping</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_monthly_targets" name="Monthly Product Group Targets" parent="menu_farolin_dashboard"
+              action="action_monthly_targets" sequence="60" groups="base.group_system"/>
+    <menuitem id="menu_carton_units" name="Product Carton Units" parent="menu_farolin_dashboard"
+              action="action_carton_units" sequence="61" groups="base.group_system"/>
+</odoo>

@@ -1,0 +1,31 @@
+Product Expiry Management staging release, 2026-10-28
+Repository adminfarolin/odoo19, branch test3 only. No erp changes authorized or performed.
+Menu: Dashboards > Farolin Inventory > Product Expiry Management
+Action: /odoo/action-1450
+Version: 19.0.1.2.0. Latest build eec6869534199faeece9d424d3843bc90d444ed6, Test Success.
+Default: 911 grouped product/lot/location/company rows, 426 products.
+Status rows: expired recent 30, expired old 132, 1-3 months 11, >=3 months 74, <1 month 5, missing/invalid 659.
+Actual stock.lot fields inspected via technical Models UI: standard expiration_date exists; production date absent.
+Product Brand and Lot Number Category source fields not found via ACL-aware fields_get. Shown as Unspecified with visible notice.
+Calendar month thresholds, expiry today usable urgent; dates through 1900 unknown. No guessed production dates.
+Positive on-hand quants in internal/scrap locations only; reserved and available shown separately; quantities grouped by unit.
+Scrap location flags and scrap-labelled locations marked for disposal-status review; never directly recommended for sale.
+Read access uses stock.group_stock_user and ORM company/record rules, no sudo for inventory.
+UI: status filter 5 rows; + product 999931 yields 1 row, 60 Box, Farol/Stock, expiry 2026-10-29.
+Location OR preserves 1 row; limiting to Offic/Stock gives zero; AI disabled for empty result.
+Clear restored 911; Next displayed 201-400 of 911 with 200 table rows.
+AI consent explicitly obtained for product names/codes, locations, quantities/units, expiry/days, totals only.
+No lot numbers, internal IDs or personal fields exported. Full counts, top100 priority sample with disclosure.
+Local tests: Python/XML parse, 11 date boundaries, payload exclusion/sample bound, JS duplicate/stale/unmount tests passed.
+Real AI request succeeded using five urgent rows. Correctly identified 60 Box at Farol/Stock and 102 Box in scrap-labelled stock.
+Prompt revised to plain Persian text, scoped interpretation, and no inference of data accuracy from zero reservations.
+Every response now carries deterministic filtered-scope and stock-availability limitations.
+AI response clears on product filter change (verified).
+Dark native theme: table text rgb(241,237,243), surface rgb(37,43,54); original System preference restored.
+At narrow viewport filters stack and table scrolls horizontally; no viewport override retained.
+Source fields Production Date / Product Brand / Lot Number Category still absent and explicitly disclosed, no dates inferred from lot numbers.
+Final test3 build: 54855666e13bac3765b2ae2270c6a00f8b9a535c, Test Success.
+Final real AI request with urgent status + code 999931 returned text explicitly scoped to 1 row, 60 Box, 1 day to expiry. Mandatory scope/availability preface verified.
+Final deliverable open with urgent filter (5 rows), no product restriction; AI clears on scope change.
+Evidence: expiry-test3-light.png, expiry-test3-dark.png, expiry-ai-test3.png.
+Awaiting user review and explicit approval before any erp deployment.

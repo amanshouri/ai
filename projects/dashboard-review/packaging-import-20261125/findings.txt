@@ -1,0 +1,18 @@
+Read-only ERP packaging inspection, 2026-11-25. No records changed.
+Odoo19 product.packaging model absent; product.product.uom_ids and product.uom used.
+27 target products. 13 one packaging option, 9 multiple, 5 no packaging.
+PZ seven SKUs: base Box; Bx8 Box uom328, factor8, reference Box.
+Royal JOY 999934/999936/999938/999940: base Box; Bx12 Box uom326 factor12 reference Box.
+Royal JOY 9999112/9999124: base Units; Ux12 Box uom329 factor12 reference Units.
+KH 999987-999993: base Box; Bx12 Box uom326 factor12 and Bx6 Box uom327 factor6. Need business choice for carton.
+Mini Cracker 999979/999983: base Units; Ux72 Box uom339 factor72 AND Ux6 Box uom340 factor72, both reference Units. Name/value inconsistency requires confirmation.
+No packaging: 9999118,9999162,9999163,9999164,9999165.
+Do not infer Box equals Carton; no carton mappings imported pending explicit business definitions.
+
+Completed after user authorized importing available unambiguous records.
+13 report carton mappings added to ERP using existing product-specific packaging UoMs; no product/unit/source packaging altered. 7 PZ x8 Box, 4 Royal JOY x12 Box, 2 Royal JOY x12 Units.
+Test3: all 13 checked for one product packaging option, names/factors, positive and negative quantity conversion; temporary target/mappings rolled back. Live staging period had zero quantities, so production figures also reconciled independently.
+ERP: transaction validated and committed all13; fresh read confirmed exact SKU set and all factors. UI action1457 displays13 rows.
+November1-24 PZ net cartons2574.75; target2400; attainment107.28125%, matched independent sum of normalized product quantities /8.
+14 remaining products unmapped: 7 KH with6/12 options, 2 Mini Crackers with inconsistent option labels and5 missing.
+No OpenAI or Telegram request made, no cron/targets/stock/accounting documents changed. Existing reports will use mappings on next analysis.

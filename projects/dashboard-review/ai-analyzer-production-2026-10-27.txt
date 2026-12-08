@@ -1,0 +1,13 @@
+AI Analyzer production deployment - 2026-10-27
+Manual erp backup ready: 2026-10-27 07:28:31 UTC / 10:58:31 Asia/Tehran.
+Database: farolin-odoo19-erp-28643205.
+Backup comment: Before AI Analyzer deployment - 2026-10-27
+Pre-release revision: 121426f2394b872dfdbe826a32f61e0845f399bc.
+PR: https://github.com/adminfarolin/odoo19/pull/3
+Merged revision: a2f4a8e5d0c556a9f1fe2c814ffc749dd96cd96c.
+Production build available, Odoo.sh Test: Warning (existing custom addon/schema warnings).
+Dashboards > Farolin Sales > Brief Sales Report loads successfully in production.
+Editable prompt settings saved with validated staging prompt.
+Real production AI request succeeded; Persian three-section response, AED net 544032.79.
+No invoice, customer, product or payment record modified.
+Evidence: erp-backup-before-ai.png and erp-ai-analyzer-live.png.

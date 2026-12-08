@@ -1,0 +1,11 @@
+Kardex ERP release 2026-11-01
+Manual backup completed before merge:
+UTC 2026-11-01 08:11:42 / Asia/Tehran 2026-11-01 11:41:42
+Database farolin-odoo19-erp-28643205
+Comment: Before Kardex English Excel release - 2026-11-01
+Pre-release revision: 046d7689947f2771ef9af928d9f02bbb768fd6aa
+PR https://github.com/adminfarolin/odoo19/pull/6
+Merge revision ecde64324dcc64d51e4d4f6db3cd3605c724b067
+Scope: new artarad_kardex module and root requirements only (8 files).
+Odoo.sh deployment: Test Success. Module activation completed. Report action1452 verified via production menu.
+Real English quantity/value downloads verified: product999931, Oct1-Nov1 2026. Opening368 / closing383; AED175.89 / AED183.06. English fixed headers and LTR verified. No inventory movements changed.

@@ -1,0 +1,15 @@
+test_aggregate_uom_not_double_converted (__main__.Tests.test_aggregate_uom_not_double_converted) ... ok
+test_all_four_workbooks_and_download_actions (__main__.Tests.test_all_four_workbooks_and_download_actions) ... ok
+test_domain_is_literal_only (__main__.Tests.test_domain_is_literal_only) ... ok
+test_invalid_dates_company_access_and_value_scope (__main__.Tests.test_invalid_dates_company_access_and_value_scope) ... ok
+test_jalali_date_uses_user_day (__main__.Tests.test_jalali_date_uses_user_day) ... ok
+test_no_cross_company_move_domain (__main__.Tests.test_no_cross_company_move_domain) ... ok
+test_qty_and_value_in_product_unit (__main__.Tests.test_qty_and_value_in_product_unit) ... ok
+test_scope_directions (__main__.Tests.test_scope_directions) ... ok
+test_syntax_and_manifest (__main__.Tests.test_syntax_and_manifest) ... ok
+test_timezone_half_open_day (__main__.Tests.test_timezone_half_open_day) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.327s
+
+OK

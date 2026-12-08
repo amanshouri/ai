@@ -1,0 +1,77 @@
+Native server schedule deployed and activated 2026-11-21.
+User explicitly approved PR10 production release, build/test and activation.
+PR: https://github.com/adminfarolin/odoo19/pull/10
+Merge: b8e88f40285f2cd252dabd05f1f9f455c3563713
+Odoo.sh production build: Test Success, observed before registry tests.
+Native module: farolin_sales_dashboard/telegram_reports.py
+Registered in farolin_sales_dashboard/__init__.py.
+
+Production DB: farolin-odoo19-erp-28643205
+Native ir.cron: 74
+Name: Farolin daily sales AI report to Telegram - 18:30 Tehran
+Server action: 1455
+Code: model._cron_farolin_telegram_daily()
+User: Administrator (base.user_admin, login admin), invoicing rights preserved.
+Allowed action groups: base.group_system only. This setting resolves the
+abstract model's lack of write ACL; no model ACL or user membership widened.
+Active: True, one-day interval.
+Next call observed: 2026-11-21 15:00:00 UTC = 18:30 Asia/Tehran.
+Today's report for 2026-11-20 already has a sent receipt, message_id 2;
+today's scheduled call will skip it. Next new daily report is expected
+2026-11-22 18:30 Tehran for 2026-11-21, subject to server/API availability.
+
+Token stored only in administrator-accessible Odoo system parameter
+farolin.telegram.bot_token. No credential stored in source or local files.
+Destination: -4865456264, منشوری - فارولین.
+Bot username: farolin_sales_ai_bot.
+Codex heartbeat automation was deleted at the user's request before release.
+
+Verification on the deployed registry:
+- Native cron method runs as the configured Administrator user.
+- Server action run passed after assigning the administrator-only action group.
+- Duplicate guard skipped existing sent receipt; no second group message sent.
+- Native daily report builder read live data and generated valid AI analysis.
+- 2026-11-20 net AED6627.20 matched get_dashboard; generated text 1485 chars.
+- Activation committed and active=True, user/interval/time/token-presence re-read.
+- No sales, accounting or stock records were modified.
+Evidence: telegram-native-schedule-active.jpg.
+
+The exact first clock-triggered run has not yet occurred at verification time.
+Uncertain Telegram outcomes are retained as unknown, not auto-retried, to
+prevent duplicate group delivery. Review receipts manually if delivery fails.
+
+2026-11-25 release update (explicit user approval to deploy and replace bot report):
+- Manual ERP backup completed 2026-11-25 05:35:05 UTC (09:05 Tehran), revision b8e88f40.
+- PR11 https://github.com/adminfarolin/odoo19/pull/11 merged to erp.
+- Merge 66200d92ffe108aafbb0329f8fcfc23dea6a2d54, installed version 19.0.1.2.3.
+- SH build displayed Test Warning; actual production registry loaded successfully.
+  Startup retained existing payment-field and res.users.settings warnings. Do not
+  claim that the specific SH warning cause was independently established.
+- Promoted tested management comparison helpers, authoritative date headers,
+  monthly product-group AED/carton targets and explicit carton-unit mappings.
+- Telegram builder now calls get_management_agent_analysis, the same five-part
+  analysis as the dashboard, for the main company and MTD through yesterday.
+- Preserved native cron74/server action1455 and its administrator user, one-day
+  interval, active=True, failure_count=0. Next 2026-11-25 15:00:00 UTC =18:30 Tehran.
+- Multipart messages preserve all text, count UTF-16 size conservatively, retain
+  all returned IDs and keep unknown partial outcomes reserved against retries.
+- Six Telegram transport/builder tests passed; actual staging OpenAI preview
+  succeeded without sending to Telegram. Nine management tests had passed.
+- Production actuals for November1-24 vs October1-24: net116699.22 vs93443.29 AED,
+  change23255.93 AED (+24.8877%). Current undelivered net141575.7946239999 AED,
+  45 orders/189 lines. Generated report values matched server payload.
+- Manual new-format Telegram test sent from native Odoo, receipt state sent,
+  message_id8, one part, 2026-11-25T09:19:21.417143+03:30.
+- Manual ledger suffix: 2026-11-24-management-format-test-2026-11-25. The standard
+  daily key for November24 remained absent; the evening delivery is not skipped
+  because of this manual test. Do not resend the manual test.
+- Production target action1456 and carton action1457 loaded in browser; both
+  contain zero records. Actual targets and carton-unit choices still require the
+  user. No values were fabricated or copied from temporary tests.
+- Production browser Oman chat verified November1-25 against October1-25; empty
+  matching sets were stated explicitly. Cleared the test filter afterward.
+- Evidence: erp-backup-before-management-telegram-20261125.jpg,
+  erp-management-native-cron-20261125.jpg,
+  erp-telegram-analysis-reconciled-20261125.jpg,
+  erp-telegram-management-delivery-20261125.jpg,
+  erp-target-menu-20261125.jpg, erp-filtered-agent-verified-20261125.jpg.

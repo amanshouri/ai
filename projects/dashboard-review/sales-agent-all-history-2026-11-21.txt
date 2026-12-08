@@ -1,0 +1,45 @@
+Production native AI configuration updated 2026-11-21.
+Agent: Farolin Sales Management Agent (ai.agent 8)
+URL: https://farolin-odoo19.odoo.com/odoo/action-1396/8
+Tool: Farolin Sales Aggregates (ir.actions.server 1453)
+Topic: Farolin Live Sales. Instructions and system prompt updated.
+Code: sales-agent-full-data.py; schema: sales-agent-full-data-schema.json.
+Previous code: sales-agent-tool.py. Odoo Code History is available.
+
+Scope authorized by user in this chat: sales orders, customer invoices/refunds,
+customer and salesperson names, product names/codes, quantities, amounts,
+discount, tax and payment status, read as needed and analyzed via OpenAI.
+No ACLs, record rules or company access were expanded. env(su=False), uid 1
+blocked, invoicing membership required, explicit active-company domain.
+Models restricted to account.move.line and sale.order.line. Read only.
+No arbitrary model, field list, domain or code accepted from the model.
+No module deployment or transaction/stock changes performed for this update.
+
+All-history is now the default for questions without a date restriction.
+Explicit inclusive dates remain supported, without the old 367-day cap.
+All matching accessible lines contribute to totals. Group output is paginated
+in 50 rows, sorted descending net AED; has_more and group_count disclosed.
+Customers/products/salespeople/name or code and document-number search supported.
+Grouping: summary/customer/product/salesperson/country/city/category/month/
+payment/document. Orders separate from invoice revenue. Quantity by unit.
+Date conversion uses each document's currency/company/date. Future-dated
+matching documents are counted and prompt requires disclosure.
+
+Live tests as Administrator on ERP:
+1. All posted invoice/refund history: net AED 683458.90, documents 731,
+   credit notes 171, customer invoices 560, dates 2026-03-16..2026-11-29.
+   Future-dated documents 1 relative to server date.
+   Dashboard 2020-01-01..2026-12-31 after refresh: net displayed 683459,
+   documents 731, matching rounded values. Initial stale report was refreshed.
+2. Follow-up MOTHAMAN: net AED 87081.40, 4 documents. Top invoice
+   INV/2026/00529 AED72173.40; paid, residual0; dates/other top invoices returned.
+3. Confirmed sales orders all customers: 589, net AED852475.54; top product
+   breakdown returned. Agent explicitly kept order basis separate.
+4. Specific invoice INV/2026/00529 product breakdown: net AED72173.40;
+   BBQ/Cheese/Garlic & Pepper Mini Cracker15 each AED16200.
+Screenshot: sales-agent-all-history-erp.jpg.
+
+Limitations: tested with Administrator only, not a second user's login.
+Pagination beyond page1 was not separately exercised. Draft/cancelled order
+queries were not exercised. Existing dashboard inline chat continues to use
+its selected dashboard scope; this update targets the native AI app agent.

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="artarad_view_kardex_report" model="ir.ui.view">
+        <field name="name">Kardex Wizard</field>
+        <field name="model">artarad.kardex.report.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Options">
+                <group>
+                    <group>
+                        <field name="company_id" groups="base.group_multi_company"/>
+                        <field name="date_start" required="1"/>
+                        <field name="date_end" required="1"/>
+                        <field name="type" required="1"/>
+                        <field name="single_product_id"
+                               invisible="type !='single'"
+                            required=" type == 'single'"/>
+                        <field name="warehouse_id" domain="[('company_id', '=', company_id)]" invisible=" type != 'single'"/>
+                        <field name="location_id" options="{'no_create': True}" invisible=" type != 'single'"
+                               domain="[('usage', '=', 'internal'), ('company_id', 'in', [False, company_id])]"/>
+
+
+                    </group>
+                </group>
+
+                <group>
+                    <field name="multi_products_domain"
+                           invisible="type != 'multi'"
+                         
+                           widget="domain" options="{'model': 'product.product'}"/>
+                    <field name="category_domain"
+                           invisible=" type != 'category'"
+                    
+                           widget="domain" options="{'model': 'product.category'}"/>
+                </group>
+
+                <div class="alert alert-info" role="status">Quantity Kardex follows the selected location/warehouse. Value and aggregated reports cover the whole selected company, in its currency. Amounts are current recorded stock-move values, not a historical general-ledger valuation. Category reports require one product unit per category.</div>
+                <footer>
+                    <button name="action_generate_single_product_qty_kardex" string="Generate Qty Kardex " type="object"
+                           invisible="type in ('multi','category')" class="btn-primary"/>
+                    <button name="action_generate_single_product_value_kardex" string="Generate Value Kardex"
+                            type="object"
+                           invisible="type in ('multi','category')" class="btn-primary"/>
+                    <button name="action_generate_multi_products_kardex" string="Generate Aggregated Kardex"
+                            type="object"
+                           invisible="type in ('single','category')" class="btn-primary"/>
+
+                    <button name="action_generate_product_category_kardex" string="Generate Product Category Kardex"
+                            type="object"
+                           invisible="type in ('single','multi')" class="btn-primary"/>
+
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="artarad_action_kardex_report" model="ir.actions.act_window">
+        <field name="name">Kardex Report</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">artarad.kardex.report.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="artarad_view_kardex_report"/>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="artarad_menu_kardex_report" name="Kardex Report" parent="stock.menu_warehouse_report" sequence="1000" groups="stock.group_stock_manager,artarad_kardex.group_kardex_export"
+              action="artarad_action_kardex_report"/>
+
+
+</odoo>

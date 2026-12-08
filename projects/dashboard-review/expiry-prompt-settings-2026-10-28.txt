@@ -1,0 +1,9 @@
+Expiry AI prompt settings - test3 only - 2026-10-28
+Version 19.0.1.2.2, release commit 8bb525b4225ccf6aab775269bcdd0429ccbdcc8e.
+Independent ir.config_parameter: farolin_sales_dashboard.expiry_ai_prompt.
+Text field farolin_expiry_ai_prompt, explicit get_values/set_values (Odoo 19 compatible).
+Menu observed: Dashboards > Farolin Inventory > Expiry AI Analyzer Settings, action-1451.
+Sales prompt unchanged, fixed data/access rules prepended to expiry prompt.
+Tests passed: local save/load, independent sales parameter and empty reset; existing expiry logic tests pass.
+Live save/reload and configured prompt execution still pending due connection loss to test3 and Odoo.sh during settings load.
+No erp changes performed.

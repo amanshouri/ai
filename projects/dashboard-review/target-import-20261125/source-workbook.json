@@ -1,0 +1,215 @@
+{
+  "source": "C:\\Users\\manshouri.a\\Downloads\\Telegram Desktop\\Target sales 112026.xlsx",
+  "sha256": "33b4535f0cc2e01feba7989a1ff6018c3b2604221c5730a980eab5a26cdbb871",
+  "sheets": [
+    {
+      "name": "Sheet1",
+      "range": "B1:C29",
+      "merges": [
+        "C3:C9",
+        "C10:C16",
+        "C17:C23",
+        "C24:C26",
+        "C27:C28"
+      ],
+      "rows": [
+        [
+          {
+            "cell": "B2",
+            "value": "Product"
+          },
+          {
+            "cell": "C2",
+            "value": "Target total Carton"
+          }
+        ],
+        [
+          {
+            "cell": "B3",
+            "value": "[999906] Farkhondeh Biscuit PZ (Saffron, 750g, IF)"
+          },
+          {
+            "cell": "C3",
+            "value": 2400
+          }
+        ],
+        [
+          {
+            "cell": "B4",
+            "value": "[999909] Farkhondeh Biscuit PZ (Cardamom Topped  Sesame, 700g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B5",
+            "value": "[999911] Farkhondeh Biscuit PZ (Barley Flour, 700g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B6",
+            "value": "[999912] Farkhondeh Biscuit PZ (Orange, 750g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B7",
+            "value": "[999914] Farkhondeh Biscuit PZ (Coconut, 750g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B8",
+            "value": "[999916] Farkhondeh Biscuit PZ (Banana, 750g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B9",
+            "value": "[999920] Farkhondeh Biscuit PZ (Hazelnut, 750g. IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B10",
+            "value": "[999988] Farkhondeh Biscuit KH (Apple Cinnamon, 215g, IF)"
+          },
+          {
+            "cell": "C10",
+            "value": 300
+          }
+        ],
+        [
+          {
+            "cell": "B11",
+            "value": "[999987] Bika Biscuit KH (Forest Fruits, 215g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B12",
+            "value": "[999989] Farkhondeh Biscuit KH (Cocoa Multi Cereals, 215g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B13",
+            "value": "[999990] Farkhondeh Biscuit KH (Multi Cereals, 215g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B14",
+            "value": "[999991] Farkhondeh Biscuit KH (Sugar Free, 195g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B15",
+            "value": "[999992] Farkhondeh Biscuit KH (Dark Chocolate Sugar Free, 195g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B16",
+            "value": "[999993] Farkhondeh Biscuit KH (Saffron Sugar Free, 195g, IF)"
+          }
+        ],
+        [
+          {
+            "cell": "B17",
+            "value": "[999936] Royal JOY Tart Cherry (180 Days, 6 pcs, UF)"
+          },
+          {
+            "cell": "C17",
+            "value": 100
+          }
+        ],
+        [
+          {
+            "cell": "B18",
+            "value": "[999940] Royal JOY Tart Red Velvet (180 Days, 6 pcs, UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B19",
+            "value": "[999938] Royal JOY Tart Chocolate  (30 Days, 6 pcs, UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B20",
+            "value": "[999934] Royal JOY Dubai Tart (180 Days, 6 pcs, UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B21",
+            "value": "[9999112] Royal Joy Tart Choco Velvet (120 Days, 6 pcs, UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B22",
+            "value": "[9999118] Royal Joy Tart Coco Chocolate (120 Days, 6 pcs, UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B23",
+            "value": "[9999124] Royal Joy Tart Choco Vanilla (120 Days, 6 pcs, UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B24",
+            "value": "[9999162] Meet Joy Dessert Cake Black Mulberry"
+          },
+          {
+            "cell": "C24",
+            "value": 450
+          }
+        ],
+        [
+          {
+            "cell": "B25",
+            "value": "[9999163] Meet Joy Dessert Cake Choco Velvet"
+          }
+        ],
+        [
+          {
+            "cell": "B26",
+            "value": "[9999164] Meet Joy Dessert Cake Chocolate"
+          }
+        ],
+        [
+          {
+            "cell": "B27",
+            "value": "[999983]Fun Of Day Mini Cracker 15g (Cheese, 12x 6 Pcs. UF)"
+          },
+          {
+            "cell": "C27",
+            "value": 500
+          }
+        ],
+        [
+          {
+            "cell": "B28",
+            "value": "[999979] Fun Of Day Mini Cracker 15g(BBQ,  12x 6 Pcs. UF)"
+          }
+        ],
+        [
+          {
+            "cell": "B29",
+            "value": "[9999165] Ben Croissant (Cocoa Cream)"
+          },
+          {
+            "cell": "C29",
+            "value": 500
+          }
+        ]
+      ]
+    }
+  ]
+}

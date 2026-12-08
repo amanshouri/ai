@@ -1,0 +1,8 @@
+IRANSans existing user project font bundled (97,876 bytes).
+28 local regression tests passed.
+Test3 native Qt renderer created three PNGs; pdffonts confirms embedded IRANSans.
+Manual ERP backup: 2026-11-27 12:14:04 UTC.
+PR17 merge: d637eee4f48eea72189da486809a754e4b740711.
+Version:19.0.1.2.9.
+Production verification pending.
+Production verification PASSED: installed1.2.9, font SHA matches, actual native cron method rendered three1100px PNG pages from the real live Nov26 payload. Sender intercepted only for verification; no Telegram messages sent. Cron74 active daily next2026-11-27 15:00UTC=18:30Tehran. Private production preview attachment8651 created and inspected; downloaded via getByRole(img).downloadMedia().

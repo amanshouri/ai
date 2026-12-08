@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ai_analyzer_settings" model="ir.ui.view">
+        <field name="name">farolin.ai.analyzer.settings</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app name="farolin_sales_dashboard" string="Farolin Sales" groups="base.group_system">
+                    <block name="farolin_ai_analyzer" title="AI Analyzer">
+                        <setting id="farolin_ai_prompt_setting" string="Editable analysis prompt"
+                                 help="Applies to the next analysis after saving. Clear to use the default prompt. Uses Farolin's native OpenAI provider settings; no key is copied from another system.">
+                            <field name="farolin_ai_prompt" nolabel="1" class="w-100"/>
+                            <div class="text-muted mt-2">Only numeric totals, monthly trends and country/city/product-category summaries are sent to OpenAI when AI Analyzer is clicked. Customer/staff names, record IDs and document text are excluded. Editing this prompt does not expand the exported data or access rights.</div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+    <record id="action_ai_analyzer_settings" model="ir.actions.act_window">
+        <field name="name">AI Analyzer Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'farolin_sales_dashboard'}</field>
+    </record>
+    <menuitem id="menu_ai_analyzer_settings" name="AI Analyzer Settings" parent="menu_farolin_dashboard"
+              action="action_ai_analyzer_settings" sequence="90" groups="base.group_system"/>
+</odoo>

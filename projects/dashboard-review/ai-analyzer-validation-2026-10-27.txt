@@ -1,0 +1,16 @@
+AI Analyzer staging validation, 2026-10-27
+Repository: adminfarolin/odoo19, branch test3.
+Feature build: 289ad5033b9779d6a0dd23dc58feeabe7c5de5f2.
+User explicitly approved sending aggregate Farolin sales data to OpenAI.
+Real request succeeded: Persian executive summary, review points and next checks.
+Source net sales: AED 544032.7852, 616 invoice/credit-note documents including 157 credits.
+Changing Country to Oman cleared the existing AI result. Clear filters restored default scope.
+No customer/staff names, internal IDs or document text included in payload.
+Response remains advisory: first response described document count ambiguously; 157 credits are INCLUDED in 616.
+Local payload tests (4) and frontend request lifecycle tests passed.
+Settings validation exposed unsupported Text config_parameter in Odoo 19.
+Fixed with explicit get_values/set_values for multiline prompt persistence.
+Production has not received this AI feature in this validation run.
+Settings fix commit: d40aaddf9b001062896cee94ab32cb9f0042d1b0. Odoo.sh Test: Success.
+Settings loaded, prompt saved and persisted after reload.
+Staging prompt now explicitly states credit_notes is a subset of invoices and requests 2-decimal amounts.

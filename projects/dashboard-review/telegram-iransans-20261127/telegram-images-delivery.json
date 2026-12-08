@@ -1,0 +1,15 @@
+{
+  "state": "sent",
+  "bot": "farolin_sales_ai_bot",
+  "chat_id": "-4865456264",
+  "image_count": 3,
+  "part_count": 4,
+  "message_ids": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "sent_at": "2026-11-27T15:56:10.825509+03:30",
+  "ledger_suffix": "2026-11-26-iransans-photo-test-2026-11-27"
+}

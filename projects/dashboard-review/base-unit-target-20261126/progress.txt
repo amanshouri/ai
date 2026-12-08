@@ -1,0 +1,4 @@
+PR15 merged ee88ab397a89f45ca4d51d4c9565e13c8e41a5dc
+Backup: 2026-11-26 19:16:11 UTC
+22 local tests PASS; six native test3 integration scenarios PASS
+Pending: production clear report mappings and live report verification.

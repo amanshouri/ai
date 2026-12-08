@@ -1,0 +1,46 @@
+{
+  "source": "C:\\Users\\manshouri.a\\Documents\\ChatGPT\\Farolin\\outputs\\01a17bf4-8102-7790-be22-3c221d50eb41\\Farolin_Carton_Quantities_To_Confirm.xlsx",
+  "sha256": "a2d9292565f5dc9018137c2abac9000582b487db34aeacc5673f03e95bd842c6",
+  "records": [
+    {
+      "code": "999987",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999988",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999989",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999990",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999991",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999992",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999993",
+      "base_unit": "Box",
+      "quantity": 6
+    },
+    {
+      "code": "999979",
+      "base_unit": "Units",
+      "quantity": 6
+    }
+  ]
+}

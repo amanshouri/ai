@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_admin_wizard,admin_kardex_wizard,model_artarad_kardex_report_wizard,stock.group_stock_manager,1,1,1,1
+access_kardex_export_wizard,kardex_export_wizard,model_artarad_kardex_report_wizard,artarad_kardex.group_kardex_export,1,1,1,0

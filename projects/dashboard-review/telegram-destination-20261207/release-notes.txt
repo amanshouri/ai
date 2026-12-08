@@ -1,0 +1,8 @@
+Requested group:Farolin Reports (AI)
+Verified Telegram chat ID:-5513063653; typegroup; botmember.
+Old-group delivery disabled by paused cron74 and empty farolin.telegram.chat_id.
+Production backup2026-12-07 19:05:34UTC.
+28 local tests PASS. PR18 merge b2362997d01b3b41b829f4592c8108e22b9e1746.
+Version19.0.1.2.10 changes only destination guard constants and manifest version.
+Activation and confirmation test pending production build.
+Activation COMPLETE: code and config bind only chat-5513063653 / Farolin Reports(AI). Production version1.2.10 verified. Confirmation photo and text sent successfully, messages73,74. Cron74 reactivated daily next2026-12-08 18:30Tehran /15UTC. No financial report sent for the connection test. Old group excluded by code and settings.

@@ -1,0 +1,73 @@
+{
+  "type": "object",
+  "properties": {
+    "period": {
+      "type": "string",
+      "description": "all for all history when no dates specified; otherwise inclusive YYYY-MM-DD/YYYY-MM-DD",
+      "maxLength": 21
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "invoices",
+        "orders"
+      ],
+      "description": "invoices = posted customer invoices minus credit notes, default. orders = confirmed sale orders unless status given; never add orders to invoices."
+    },
+    "group_by": {
+      "type": "string",
+      "enum": [
+        "summary",
+        "customer",
+        "product",
+        "salesperson",
+        "country",
+        "city",
+        "category",
+        "month",
+        "payment",
+        "document"
+      ]
+    },
+    "customer": {
+      "type": "string",
+      "description": "Customer name substring or empty string for all",
+      "maxLength": 160
+    },
+    "product": {
+      "type": "string",
+      "description": "Product name or code substring or empty string for all",
+      "maxLength": 160
+    },
+    "salesperson": {
+      "type": "string",
+      "description": "Salesperson name substring or empty string for all",
+      "maxLength": 160
+    },
+    "status": {
+      "type": "string",
+      "description": "Empty for default. invoices: paid,not_paid,partial,in_payment,reversed,blocked,invoicing_legacy. orders: sale,draft,sent,cancel.",
+      "maxLength": 160
+    },
+    "page": {
+      "type": "integer",
+      "description": "1 initially; 50 rows per page. Totals always cover all matching lines."
+    },
+    "document": {
+      "type": "string",
+      "description": "Invoice or sale order number substring (e.g. INV/2026/00529), or empty for all documents. Combine with group_by=product for its line breakdown.",
+      "maxLength": 160
+    }
+  },
+  "required": [
+    "period",
+    "source",
+    "group_by",
+    "customer",
+    "product",
+    "salesperson",
+    "status",
+    "page",
+    "document"
+  ]
+}

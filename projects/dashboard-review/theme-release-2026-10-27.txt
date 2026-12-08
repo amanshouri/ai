@@ -1,0 +1,17 @@
+Theme readability release - 2026-10-27
+PR: https://github.com/adminfarolin/odoo19/pull/4
+Staging: f7b6f80249befeb0acb443649af55040d4e3c4d3
+Scope: dashboard.scss and version 19.0.1.1.1 only.
+Native Odoo dark assets and Light mode rendered successfully on test3.
+Computed dark labels rgb(241,237,243), surface #252b36; muted #c4bac8.
+Computed light labels rgb(51,49,58); input white.
+Screenshots test3-report-dark.png, test3-report-light.png.
+Staging user theme restored to original System.
+Production backup: 2026-10-27 07:59:29 UTC / 11:29:29 Asia/Tehran.
+Backup comment: Before report theme fix - 2026-10-27.
+Pre-release revision: a2f4a8e5d0c556a9f1fe2c814ffc749dd96cd96c.
+Merged to erp: 21885ae8406c466f70977eaab61d82a40c0f73f3.
+Production build available (Warning); report assets compile and load successfully.
+Production Light/System: labels rgb(51,49,58). Production Dark: rgb(241,237,243).
+Native production dark/light render verified; production user original System preference restored.
+Evidence: erp-report-light.png, erp-report-dark.png, erp-backup-before-theme.png.

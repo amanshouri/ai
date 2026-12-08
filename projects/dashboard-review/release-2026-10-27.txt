@@ -1,0 +1,25 @@
+Release completed 2026-10-27.
+Repository: adminfarolin/odoo19
+PR: https://github.com/adminfarolin/odoo19/pull/1 (merged)
+ERP release commit: f61a8f2c8b95bfa5b5ded1743ade7d1a09e0ec8e
+Pre-release ERP commit: cc3e8e29f9d80096b3f6d01354bca0bffda0444d
+Manual production backup: 2026-10-27 06:44:12 UTC (10:14:12 Asia/Tehran).
+Database: farolin-odoo19-erp-28643205.
+Backup comment as saved by Odoo.sh (50-character limit): Before Farolin sales dashboard deployment - 2026-1
+Odoo.sh confirmed Manual Backup Ready; manual backup retention is 3 days.
+Build result: Success on test3 and erp.
+Module farolin_sales_dashboard installed on both test3 and erp.
+Production URL: https://farolin-odoo19.odoo.com/odoo/action-1448
+Menu: Farolin Dashboards > Brief Sales Report.
+
+Verification:
+- Standard Invoice Analysis untaxed total in test3: AED 544,032.80, reconciles to dashboard.
+- Default 2026 period: 616 invoice/credit documents, 105 customers, 2567 lines.
+- Cross filter salesperson Amjad Baig: AED 305,486.74; 297 documents.
+- Combined Amjad Baig + Dubai: approximately AED 78,358; 118 documents.
+- May 2026 chart filter and date-range filter agree: AED 92,932.43; 71 documents.
+- Amount/quantity switch works; clear filters restores default totals.
+- ERP post-install default totals agree with test3; salesperson filtering and clear tested on erp.
+- No invoice, payment, customer or product data edited during verification.
+
+Rollback reference: revert the release code via a reviewed git change; use the pre-release backup only if database restoration is actually required and specifically authorized. No restore was performed.

@@ -1,0 +1,124 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* artarad_kardex
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0+e-20230917\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-10-23 09:24+0000\n"
+"PO-Revision-Date: 2023-10-23 12:55+0330\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Generator: Poedit 3.4\n"
+
+#. module: artarad_kardex
+#: model_terms:ir.ui.view,arch_db:artarad_kardex.artarad_view_kardex_report
+msgid "Cancel"
+msgstr "لغو"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__create_date
+msgid "Created on"
+msgstr "ایجاد شده در"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__date_end
+msgid "Date End"
+msgstr "تاریخ پایان"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__date_start
+msgid "Date Start"
+msgstr "تاریخ شروع"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: artarad_kardex
+#: model_terms:ir.ui.view,arch_db:artarad_kardex.artarad_view_kardex_report
+msgid "Download Kardex(qty)"
+msgstr "دانلود کاردکس (تعداد)"
+
+#. module: artarad_kardex
+#: model_terms:ir.ui.view,arch_db:artarad_kardex.artarad_view_kardex_report
+msgid "Download Kardex(value)"
+msgstr "دانلود کاردکس (ارزش)"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__generated_file_content
+msgid "Generated File Content"
+msgstr "محتوای فایل تولید شده"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: artarad_kardex
+#: model:ir.model,name:artarad_kardex.model_stock_location
+msgid "Inventory Locations"
+msgstr "مکان های انبارداری"
+
+#. module: artarad_kardex
+#: model:ir.ui.menu,name:artarad_kardex.artarad_menu_kardex_report
+msgid "Kardex Report"
+msgstr "گزارش کاردکس"
+
+#. module: artarad_kardex
+#: model:ir.actions.act_window,name:artarad_kardex.artarad_action_kardex_report
+msgid "Kardex Report Action"
+msgstr "اقدام گزارش کاردکس"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard____last_update
+msgid "Last Modified on"
+msgstr "آخرین تغییرات در"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخرین بروز رسانی توسط"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروز رسانی در"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__location_id
+msgid "Location"
+msgstr "مکان"
+
+#. module: artarad_kardex
+#: model_terms:ir.ui.view,arch_db:artarad_kardex.artarad_view_kardex_report
+msgid "Options"
+msgstr "گزینه‌ها"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__product_id
+msgid "Product"
+msgstr "محصول"
+
+#. module: artarad_kardex
+#: model:ir.model.fields,field_description:artarad_kardex.field_artarad_kardex_report_wizard__warehouse_id
+#: model:ir.model.fields,field_description:artarad_kardex.field_stock_location__store_warehouse_id
+msgid "Warehouse"
+msgstr "انبار"
+
+#. module: artarad_kardex
+#: model:ir.model,name:artarad_kardex.model_artarad_kardex_report_wizard
+msgid "artarad.kardex.report.wizard"
+msgstr ""

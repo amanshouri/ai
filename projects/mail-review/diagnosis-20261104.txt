@@ -1,0 +1,14 @@
+ERP email diagnosis 2026-11-04 (read-only settings review; one user-authorized test quotation and contact created).
+SMTP: mail.farolin.com:25, STARTTLS with certificate validation, username office@farolin.com; Test Connection Successful.
+FROM filtering empty. Alias domain farolin-odoo19.odoo.com; default_from notifications; bounce bounce; catchall catchall.
+Test quotation S00616, sale.order618, zero value, not confirmed; contact Admin - Email Test 2026-11-04, email amir.manshouri@gmail.com.
+Test proforma PDF7956. Subject EMAIL DELIVERY TEST - Farolin Proforma S00616 - No commercial transaction.
+Message header From shown in UI: Administrator <amir.manshouri@gmail.com>.
+Notification Type Email, status Bounced for test recipient. Other two notifications are internal Inbox Delivered, not external emails.
+Bounce reason: Gmail 550-5.7.26 sender unauthenticated. DKIM did not pass. SPF farolin-odoo19.odoo.com with IP23.83.223.106 did not pass. Relay mailchannels.net.
+Public farolin.com SPF: v=spf1 +a +mx +ip4:192.250.239.174 include:spf.mysecurecloudhost.com ~all
+Proposed, NOT APPLIED: set existing shared SMTP server FROM Filtering to office@farolin.com; set current alias domain Default From Alias to full office@farolin.com. Keep domain/bounce/catchall unchanged, so inbound routing is preserved. Re-send only the same test to user-provided Gmail and verify result; further DKIM/provider work may be needed if still rejected.
+User requested explicit approval before correction; waiting. No SMTP/password/alias/domain/DNS or user account changes made. Test record not deleted; user said cleanup later.
+
+APPROVED UPDATE: user explicitly approved default sender office@farolin.com, SMTP FROM Filtering office@farolin.com and resend of same test quotation to amir.manshouri@gmail.com. Both values saved and visually verified after reload. Domain, bounce, catchall, SMTP port/TLS/credentials unchanged. Test2 sent with subject EMAIL DELIVERY TEST 2 - Farolin Proforma S00616 - office sender. Recipient popup currently shows delivered for the test contact; inbox receipt pending user confirmation.
+User confirmed Test2 arrived in Gmail INBOX. Sender correction validated end to end.

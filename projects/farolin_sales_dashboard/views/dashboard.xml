@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_sales_dashboard" model="ir.actions.client">
+        <field name="name">Farolin · Brief Sales Report</field>
+        <field name="tag">farolin_sales_dashboard</field>
+    </record>
+    <menuitem id="menu_farolin_dashboard" name="Farolin Sales" sequence="10"
+              parent="spreadsheet_dashboard.spreadsheet_dashboard_menu_root"
+              groups="account.group_account_invoice"/>
+    <menuitem id="menu_brief_sales" name="Brief Sales Report" parent="menu_farolin_dashboard"
+              action="action_sales_dashboard" sequence="10"/>
+</odoo>

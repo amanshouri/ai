@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "production_database": "farolin-odoo19-erp-28643205",
+  "cron_id": 74,
+  "cron_active": true,
+  "configured_chat_id": "-5513063653",
+  "group_title": "Farolin Reports (AI)",
+  "bot_username": "farolin_sales_ai_bot",
+  "old_group_delivery_stopped": true,
+  "new_destination_active": true,
+  "confirmation_state": "sent",
+  "confirmation_message_ids": [
+    73,
+    74
+  ],
+  "confirmation_photos": 1,
+  "financial_report_sent_for_test": false,
+  "next_tehran": "2026-12-08T18:30:00+03:30",
+  "next_utc": "2026-12-08T15:00:00Z",
+  "format": "PNG tables plus summary and actions",
+  "font": "IRANSans",
+  "module_version": "19.0.1.2.10",
+  "pr": "https://github.com/adminfarolin/odoo19/pull/18",
+  "merge": "b2362997d01b3b41b829f4592c8108e22b9e1746",
+  "codex_required": false
+}
